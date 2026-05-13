@@ -1,0 +1,13 @@
+Model: DeepCNN
+Type: Baseline
+
+Parameters: 423,498
+
+Training Setup:
+- Epochs: 50
+- Batch Size: 128
+- Optimizer: AdamW
+- Scheduler: CosineAnnealingLR
+- Label Smoothing: 0.05
+
+Best Accuracy: 86.98%

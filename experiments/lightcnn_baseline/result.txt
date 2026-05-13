@@ -1,0 +1,6 @@
+Model: LightCNN
+Type: Baseline
+
+Parameters: 267,738
+
+Best Accuracy: 76.69%

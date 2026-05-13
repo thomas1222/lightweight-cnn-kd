@@ -1,0 +1,16 @@
+Model: LightCNN
+Type: Vanilla Knowledge Distillation
+
+Teacher: ResNet18
+Teacher Accuracy: 93.44%
+
+Parameters: 267,738
+
+KD Settings:
+- Temperature: 4
+- Alpha: 0.7
+
+Best Accuracy: 76.93%
+
+Observation:
+Vanilla KD provided only a small improvement under the current setup.

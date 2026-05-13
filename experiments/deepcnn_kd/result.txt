@@ -1,0 +1,16 @@
+Model: DeepCNN
+Type: Vanilla Knowledge Distillation
+
+Teacher: ResNet18
+Teacher Accuracy: 93.44%
+
+Parameters: 423,498
+
+KD Settings:
+- Temperature: 4
+- Alpha: 0.9
+
+Best Accuracy: 86.50%
+
+Observation:
+Only marginal improvement was observed compared to the baseline model.
